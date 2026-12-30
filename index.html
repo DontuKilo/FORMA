@@ -1,0 +1,840 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FORMA — Sculptural 3D-Printed Lighting</title>
+    <link rel="icon" href="./images/logo-forma.png" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/modern-normalize/3.0.1/modern-normalize.min.css"
+      integrity="sha512-q6WgHqiHlKyOqslT/lgBgodhd03Wp4BEqKeW6nNtlOY4quzyG3VoQKFrieaCeSnuVseNKRGpGeDU3qPmabCANg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Oswald:wght@500&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./css/styles.css" />
+  </head>
+  <body>
+    <header class="header-border">
+      <div class="container header-bg">
+        <a class="logo" href="#">
+          <svg class="svg-logo" width="16" height="16">
+            <use href="./images/icons.svg#layers"></use>
+          </svg>
+          FORMA</a
+        >
+        <nav>
+          <ul class="navigation">
+            <li>
+              <a class="nav-link" href="#collection">Collection</a>
+            </li>
+            <li>
+              <a class="nav-link" href="#materials">Materials</a>
+            </li>
+            <li>
+              <a class="nav-link" href="#studio">Studio</a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <section class="section hero-bg">
+        <div class="container">
+          <p class="subtitles subtitles-hero">
+            <svg width="14" height="14">
+              <use href="./images/icons.svg#leaf"></use>
+            </svg>
+            100% BIOPOLYMER • 3D PRINTED
+          </p>
+          <h1 class="hero-title">
+            Sculptural lighting crafted from recycled bioplastic
+          </h1>
+          <p class="hero-description">
+            Every lamp is layer-printed on demand from plant-based polymers —
+            zero waste, warm ambient glow.
+          </p>
+          <ul class="hero-buttons">
+            <li>
+              <a href="#collection" class="hero-button-first">
+                Explore Models
+              </a>
+            </li>
+            <li>
+              <button
+                type="button"
+                class="hero-button-second"
+                popovertarget="order-modal"
+              >
+                Custom Order
+              </button>
+            </li>
+          </ul>
+          <p class="scroll-text">Scroll to explore ↓</p>
+        </div>
+      </section>
+      <section id="collection" class="section">
+        <div class="container">
+          <p class="subtitles">Series 01 / Forms</p>
+          <h2 class="base-titles">3 sculptural models • Printed on demand</h2>
+          <ul class="collection-cards">
+            <li class="collection-card-first">
+              <img
+                class="bento-img"
+                src="./images/bento-1.jpg"
+                alt="aura 01 photo"
+              />
+              <div class="text-container-first">
+                <p class="card-subtitle">01 / TABLE LAMP</p>
+                <h3 class="card-title">AURA 01</h3>
+                <p class="card-description">
+                  Sculptural ribbed silhouette printed in matte bio-polymer with
+                  soft 2700K ambient diffusion.
+                </p>
+                <p class="card-price">Height 32 cm • €140</p>
+                <button
+                  popovertarget="specs-aura-01"
+                  type="button"
+                  class="card-button"
+                >
+                  Specs<svg width="14" height="14">
+                    <use href="./images/icons.svg#arrow-up-right"></use>
+                  </svg>
+                </button>
+              </div>
+            </li>
+            <li class="collection-card-second second-card-bg">
+              <img
+                class="bento-img-second"
+                src="./images/bento-2.jpg"
+                alt="Zero-mold production photo"
+              />
+              <div class="text-container-second">
+                <p class="card-subtitle-second">ECO STANDARD</p>
+                <h3 class="card-title-second">Zero-mold production</h3>
+                <p class="card-description-second">
+                  Printed layer by layer on demand without industrial tooling,
+                  chemical glues, or excess plastic waste.
+                </p>
+                <p class="card-price-second">100% Biodegradable PLA+</p>
+                <button
+                  popovertarget="specs-zero-mold-production"
+                  type="button"
+                  class="card-button-second"
+                >
+                  Specs<svg width="14" height="14">
+                    <use href="./images/icons.svg#arrow-up-right"></use>
+                  </svg>
+                </button>
+              </div>
+            </li>
+            <li class="collection-card-second">
+              <img
+                class="bento-img-second"
+                src="./images/bento-3.jpg"
+                alt="SOLIS photo"
+              />
+              <div class="text-container-second">
+                <p class="card-subtitle">02 / PENDANT LAMP</p>
+                <h3 class="card-title">SOLIS</h3>
+                <p class="card-description">
+                  Minimalist dome shade with layered 3D texture that casts soft,
+                  glare-free downward light.
+                </p>
+                <p class="card-price">Diameter 40 cm • €180</p>
+                <button
+                  popovertarget="specs-solis"
+                  type="button"
+                  class="card-button"
+                >
+                  Specs<svg width="14" height="14">
+                    <use href="./images/icons.svg#arrow-up-right"></use>
+                  </svg>
+                </button>
+              </div>
+            </li>
+            <li class="collection-card-second">
+              <img
+                class="bento-img-second"
+                src="./images/bento-4.jpg"
+                alt="ORBIT photo"
+              />
+              <div class="text-container-second">
+                <p class="card-subtitle">03 / BEDSIDE LAMP</p>
+                <h3 class="card-title">ORBIT</h3>
+                <p class="card-description">
+                  Compact spherical accent light designed for nightstands and
+                  shelving with soft 360° warm diffusion.
+                </p>
+                <p class="card-price">Diameter 18 cm • €110</p>
+                <button
+                  popovertarget="specs-orbit"
+                  type="button"
+                  class="card-button"
+                >
+                  Specs<svg width="14" height="14">
+                    <use href="./images/icons.svg#arrow-up-right"></use>
+                  </svg>
+                </button>
+              </div>
+            </li>
+            <li class="collection-card-second second-card-bg">
+              <img
+                class="bento-img-second"
+                src="./images/bento-5.jpg"
+                alt="2700K Warm Diffusion photo"
+              />
+              <div class="text-container-second">
+                <p class="card-subtitle-second">LIGHT SPECTRUM</p>
+                <h3 class="card-title-second">2700K Warm Diffusion</h3>
+                <p class="card-description-second">
+                  Engineered wall thickness filters harsh LED glare into a calm,
+                  eye-friendly evening glow.
+                </p>
+                <p class="card-price-second">CRI 95+ • Flicker-free</p>
+                <button
+                  popovertarget="specs-2700k-warm-diffusion"
+                  type="button"
+                  class="card-button-second"
+                >
+                  Specs<svg width="14" height="14">
+                    <use href="./images/icons.svg#arrow-up-right"></use>
+                  </svg>
+                </button>
+              </div>
+            </li>
+            <li class="collection-card-first">
+              <img
+                class="bento-img"
+                src="./images/bento-6.jpg"
+                alt="LUMEN photo"
+              />
+              <div class="text-container-first">
+                <p class="card-subtitle">04 / FLOOR LAMP</p>
+                <h3 class="card-title">LUMEN</h3>
+                <p class="card-description">
+                  Tall architectural column printed in matte bio-polymer with
+                  integrated rotary dimmer and soft ambient glow.
+                </p>
+                <p class="card-price">Height 125 cm • €260</p>
+                <button
+                  popovertarget="specs-lumen"
+                  type="button"
+                  class="card-button"
+                >
+                  Specs<svg width="14" height="14">
+                    <use href="./images/icons.svg#arrow-up-right"></use>
+                  </svg>
+                </button>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </section>
+      <section id="materials" class="section materials-bg">
+        <div class="container">
+          <h2 class="base-titles">Technical Standards</h2>
+          <div class="material-card">
+            <ul class="material-list-gaps">
+              <li class="material-list-item">
+                <div class="material-list-text-section">
+                  <p class="material-class-number">01</p>
+                  <h3 class="material-list-title">Bio-PLA+ Composite</h3>
+                </div>
+                <p class="material-list-description">
+                  Fully biodegradable polymer derived from corn starch and
+                  natural wood fibers.
+                </p>
+              </li>
+              <li class="material-list-item">
+                <div class="material-list-text-section">
+                  <p class="material-class-number">02</p>
+                  <h3 class="material-list-title">2700K Warm Spectrum</h3>
+                </div>
+                <p class="material-list-description">
+                  Includes a flicker-free LED bulb engineered for soft diffusion
+                  and zero heat buildup.
+                </p>
+              </li>
+              <li class="material-list-item">
+                <div class="material-list-text-section">
+                  <p class="material-class-number">03</p>
+                  <h3 class="material-list-title">0.2 mm Layer Texture</h3>
+                </div>
+                <p class="material-list-description">
+                  Precision ribbed surface creates organic shadow play
+                  impossible with injection molding.
+                </p>
+              </li>
+              <li class="material-list-item">
+                <div class="material-list-text-section">
+                  <p class="material-class-number">04</p>
+                  <h3 class="material-list-title">2.5 m Braided Cord</h3>
+                </div>
+                <p class="material-list-description">
+                  Color-matched woven textile cable with an integrated rotary
+                  dimmer switch.
+                </p>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+      <section id="studio" class="section">
+        <div class="container">
+          <div class="studio-section-display">
+            <div class="studio-img-position">
+              <img
+                class="studio-img"
+                src="./images/lighter.jpg"
+                alt="lighter photo"
+              />
+              <p class="studio-img-name">BATCH 04 • COPENHAGEN</p>
+            </div>
+            <div class="studio-second-card">
+              <p class="subtitle-studio-card">STUDIO / ADDITIVE CRAFT</p>
+              <h3 class="studio-card-title">
+                Designed to age gracefully, printed with zero waste
+              </h3>
+              <p class="studio-card-description">
+                We replace mass-produced plastic molds with local additive
+                manufacturing. Every lamp is printed to order in small batches,
+                hand-finished, and tested for warm 2700K color accuracy.
+              </p>
+              <button
+                class="studio-card-button"
+                type="button"
+                popovertarget="studio-process"
+              >
+                Studio Process
+                <svg width="14" height="14">
+                  <use href="./images/icons.svg#arrow-up-right"></use>
+                </svg>
+              </button>
+            </div>
+            <ul class="studio-card-list">
+              <li class="studio-card-list-item">
+                <p class="studio-card-list-title">100%</p>
+                <p class="studio-card-list-description">Plant-based Bio-PLA+</p>
+              </li>
+              <li class="studio-card-list-item-second">
+                <p class="studio-card-list-title-second">0 g</p>
+                <p class="studio-card-list-description-second">
+                  Production mold waste
+                </p>
+              </li>
+              <li class="studio-card-list-item">
+                <p class="studio-card-list-title">48 hrs</p>
+                <p class="studio-card-list-description">
+                  Print-to-ship turnaround
+                </p>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="footer-section">
+      <div class="container">
+        <div class="footer-display">
+          <div>
+            <a class="logo-second" href="#">
+              <svg class="svg-logo-second" width="16" height="16">
+                <use href="./images/icons.svg#layers"></use>
+              </svg>
+              FORMA</a
+            >
+            <p class="footer-under-logo-text">
+              Sculptural lighting printed on demand from plant-based
+              biopolymers. Copenhagen, Denmark.
+            </p>
+          </div>
+          <div>
+            <h3 class="footer-titles">NAVIGATION:</h3>
+            <nav>
+              <ul class="navigation navigation-footer">
+                <li>
+                  <a class="nav-link nav-link-footer" href="#collection"
+                    >Collection</a
+                  >
+                </li>
+                <li>
+                  <a class="nav-link nav-link-footer" href="#materials"
+                    >Materials</a
+                  >
+                </li>
+                <li>
+                  <a class="nav-link nav-link-footer" href="#studio">Studio</a>
+                </li>
+              </ul>
+            </nav>
+          </div>
+          <div>
+            <h3 class="footer-titles">SPECIFICATIONS:</h3>
+            <div class="footer-button-display">
+              <button
+                class="footer-buttons"
+                type="button"
+                popovertarget="specs-zero-mold-production"
+              >
+                Material &amp; Bio-PLA+</button
+              ><button
+                class="footer-buttons"
+                type="button"
+                popovertarget="specs-2700k-warm-diffusion"
+              >
+                2700K Light Guide
+              </button>
+            </div>
+          </div>
+        </div>
+        <div class="footer-copyright-texts">
+          <p class="footer-copyright">
+            &copy; 2026 FORMA Studio. All rights reserved.
+          </p>
+          <p class="footer-copyright">Zero-waste additive manufacturing</p>
+        </div>
+      </div>
+    </footer>
+    <div id="specs-aura-01" class="modal-specs" popover>
+      <button
+        type="button"
+        class="svg-close"
+        popovertarget="specs-aura-01"
+        popovertargetaction="hide"
+      >
+        <svg width="24" height="24">
+          <use href="./images/icons.svg#close"></use>
+        </svg>
+      </button>
+      <div class="justify-header-specs">
+        <p class="specs-articule">01 / TABLE LAMP</p>
+        <h3 class="specs-title">AURA 01</h3>
+      </div>
+      <img class="specs-photo" src="./images/bento-1.jpg" alt="aura 01 photo" />
+      <ul class="specs-list">
+        <li class="specs-item">
+          <p class="specs-list-title">DIMENSIONS</p>
+          <p class="specs-list-description">320 x 190 mm</p>
+        </li>
+        <li class="specs-item">
+          <p class="specs-list-title">LIGHT SOURCE</p>
+          <p class="specs-list-description">8W LED • 2700K Warm</p>
+        </li>
+        <li class="specs-item">
+          <p class="specs-list-title">PRINT TIME</p>
+          <p class="specs-list-description">14 hours (0.2 mm layer)</p>
+        </li>
+        <li class="specs-item">
+          <p class="specs-list-title">WEIGHT &amp; MATERIAL</p>
+          <p class="specs-list-description">640 g • 100% Bio-PLA+</p>
+        </li>
+      </ul>
+      <h3 class="specs-finishes-title">AVAILABLE FINISHES</h3>
+      <ul class="colors-list">
+        <li class="colors-item-first"></li>
+        <li class="colors-item-second"></li>
+        <li class="colors-item-third"></li>
+        <li class="colors-item-fourth"></li>
+      </ul>
+      <div class="border-bottom-section-specs">
+        <p class="bottom-section-text">
+          Includes 2.5 m braided cord &amp; rotary dimmer
+        </p>
+        <p class="bottom-section-price">€140</p>
+      </div>
+    </div>
+    <div id="specs-zero-mold-production" class="modal-specs" popover>
+      <button
+        type="button"
+        class="svg-close"
+        popovertarget="specs-zero-mold-production"
+        popovertargetaction="hide"
+      >
+        <svg width="24" height="24">
+          <use href="./images/icons.svg#close"></use>
+        </svg>
+      </button>
+      <div class="justify-header-specs">
+        <p class="specs-articule">02 / MATERIAL STANDARD</p>
+        <h3 class="specs-title">BIO-PLA+</h3>
+      </div>
+      <img
+        class="specs-photo"
+        src="./images/bento-2.jpg"
+        alt="BIO-PLA+ photo"
+      />
+      <ul class="specs-list">
+        <li class="specs-item">
+          <p class="specs-list-title">BASE POLYMER</p>
+          <p class="specs-list-description">Corn Starch • Plant-based</p>
+        </li>
+        <li class="specs-item">
+          <p class="specs-list-title">LAYER PRECISION</p>
+          <p class="specs-list-description">0.2 mm • Spiral Vase Mode</p>
+        </li>
+        <li class="specs-item">
+          <p class="specs-list-title">CERTIFICATION</p>
+          <p class="specs-list-description">EN 13432 Compostable</p>
+        </li>
+        <li class="specs-item">
+          <p class="specs-list-title">PRODUCTION WASTE</p>
+          <p class="specs-list-description">0% • On-demand Print</p>
+        </li>
+      </ul>
+      <h3 class="specs-finishes-title">AVAILABLE FINISHES</h3>
+      <ul class="colors-list">
+        <li class="colors-item-first"></li>
+        <li class="colors-item-second"></li>
+        <li class="colors-item-third"></li>
+        <li class="colors-item-fourth"></li>
+      </ul>
+      <div class="border-bottom-section-specs">
+        <p class="bottom-section-text">
+          Non-toxic, BPA-free &amp; 100% industrially biodegradable
+        </p>
+        <p class="bottom-section-price">ECO-01</p>
+      </div>
+    </div>
+    <div id="specs-solis" class="modal-specs" popover>
+      <button
+        type="button"
+        class="svg-close"
+        popovertarget="specs-solis"
+        popovertargetaction="hide"
+      >
+        <svg width="24" height="24">
+          <use href="./images/icons.svg#close"></use>
+        </svg>
+      </button>
+      <div class="justify-header-specs">
+        <p class="specs-articule">03 / PENDANT LAMP</p>
+        <h3 class="specs-title">SOLIS</h3>
+      </div>
+      <img class="specs-photo" src="./images/bento-3.jpg" alt="SOLIS photo" />
+      <ul class="specs-list">
+        <li class="specs-item">
+          <p class="specs-list-title">DIMENSIONS</p>
+          <p class="specs-list-description">400 x 240 mm</p>
+        </li>
+        <li class="specs-item">
+          <p class="specs-list-title">LIGHT SOURCE</p>
+          <p class="specs-list-description">12W LED • 2700K Warm</p>
+        </li>
+        <li class="specs-item">
+          <p class="specs-list-title">PRINT TIME</p>
+          <p class="specs-list-description">18 hours (0.2 mm layer)</p>
+        </li>
+        <li class="specs-item">
+          <p class="specs-list-title">WEIGHT &amp; MATERIAL</p>
+          <p class="specs-list-description">820 g • 100% Bio-PLA+</p>
+        </li>
+      </ul>
+      <h3 class="specs-finishes-title">AVAILABLE FINISHES</h3>
+      <ul class="colors-list">
+        <li class="colors-item-first"></li>
+        <li class="colors-item-second"></li>
+        <li class="colors-item-third"></li>
+        <li class="colors-item-fourth"></li>
+      </ul>
+      <div class="border-bottom-section-specs">
+        <p class="bottom-section-text">
+          Includes 2.0 m braided ceiling cord &amp; aluminum canopy
+        </p>
+        <p class="bottom-section-price">€180</p>
+      </div>
+    </div>
+    <div id="specs-orbit" class="modal-specs" popover>
+      <button
+        type="button"
+        class="svg-close"
+        popovertarget="specs-orbit"
+        popovertargetaction="hide"
+      >
+        <svg width="24" height="24">
+          <use href="./images/icons.svg#close"></use>
+        </svg>
+      </button>
+      <div class="justify-header-specs">
+        <p class="specs-articule">04 / BEDSIDE LAMP</p>
+        <h3 class="specs-title">ORBIT</h3>
+      </div>
+      <img class="specs-photo" src="./images/bento-4.jpg" alt="SOLIS photo" />
+      <ul class="specs-list">
+        <li class="specs-item">
+          <p class="specs-list-title">DIMENSIONS</p>
+          <p class="specs-list-description">180 x 175 mm</p>
+        </li>
+        <li class="specs-item">
+          <p class="specs-list-title">LIGHT SOURCE</p>
+          <p class="specs-list-description">5W LED • 2700K Warm</p>
+        </li>
+        <li class="specs-item">
+          <p class="specs-list-title">PRINT TIME</p>
+          <p class="specs-list-description">9 hours (0.2 mm layer)</p>
+        </li>
+        <li class="specs-item">
+          <p class="specs-list-title">WEIGHT &amp; MATERIAL</p>
+          <p class="specs-list-description">410 g • 100% Bio-PLA+</p>
+        </li>
+      </ul>
+      <h3 class="specs-finishes-title">AVAILABLE FINISHES</h3>
+      <ul class="colors-list">
+        <li class="colors-item-first"></li>
+        <li class="colors-item-second"></li>
+        <li class="colors-item-third"></li>
+        <li class="colors-item-fourth"></li>
+      </ul>
+      <div class="border-bottom-section-specs">
+        <p class="bottom-section-text">
+          Includes 2.0 m braided cord &amp; inline touch dimmer
+        </p>
+        <p class="bottom-section-price">€110</p>
+      </div>
+    </div>
+    <div id="specs-2700k-warm-diffusion" class="modal-specs" popover>
+      <button
+        type="button"
+        class="svg-close"
+        popovertarget="specs-2700k-warm-diffusion"
+        popovertargetaction="hide"
+      >
+        <svg width="24" height="24">
+          <use href="./images/icons.svg#close"></use>
+        </svg>
+      </button>
+      <div class="justify-header-specs">
+        <p class="specs-articule">05 / OPTICAL STANDARD</p>
+        <h3 class="specs-title">2700K SPECTRUM</h3>
+      </div>
+      <img class="specs-photo" src="./images/bento-5.jpg" alt="SOLIS photo" />
+      <ul class="specs-list">
+        <li class="specs-item">
+          <p class="specs-list-title">COLOR TEMP</p>
+          <p class="specs-list-description">2700K • Warm Evening</p>
+        </li>
+        <li class="specs-item">
+          <p class="specs-list-title">COLOR ACCURACY</p>
+          <p class="specs-list-description">CRI 95+ • Natural Tone</p>
+        </li>
+        <li class="specs-item">
+          <p class="specs-list-title">DIFFUSER WALL</p>
+          <p class="specs-list-description">3. 1.6 mm • Ribbed Optics</p>
+        </li>
+        <li class="specs-item">
+          <p class="specs-list-title">LED DRIVER</p>
+          <p class="specs-list-description">0% Flicker • Stepless Dim</p>
+        </li>
+      </ul>
+      <h3 class="specs-finishes-title">AVAILABLE FINISHES</h3>
+      <ul class="colors-list">
+        <li class="colors-item-first"></li>
+        <li class="colors-item-second"></li>
+        <li class="colors-item-third"></li>
+        <li class="colors-item-fourth"></li>
+      </ul>
+      <div class="border-bottom-section-specs">
+        <p class="bottom-section-text">
+          Eye-safe warm diffusion tested for 50,000+ hours
+        </p>
+        <p class="bottom-section-price">OPT-02</p>
+      </div>
+    </div>
+    <div id="specs-lumen" class="modal-specs" popover>
+      <button
+        type="button"
+        class="svg-close"
+        popovertarget="specs-lumen"
+        popovertargetaction="hide"
+      >
+        <svg width="24" height="24">
+          <use href="./images/icons.svg#close"></use>
+        </svg>
+      </button>
+      <div class="justify-header-specs">
+        <p class="specs-articule">06 / FLOOR LAMP</p>
+        <h3 class="specs-title">LUMEN</h3>
+      </div>
+      <img class="specs-photo" src="./images/bento-6.jpg" alt="SOLIS photo" />
+      <ul class="specs-list">
+        <li class="specs-item">
+          <p class="specs-list-title">DIMENSIONS</p>
+          <p class="specs-list-description">1250 x 240 mm</p>
+        </li>
+        <li class="specs-item">
+          <p class="specs-list-title">LIGHT SOURCE</p>
+          <p class="specs-list-description">18W LED • 2700K Warm</p>
+        </li>
+        <li class="specs-item">
+          <p class="specs-list-title">PRINT TIME</p>
+          <p class="specs-list-description">38 hours (0.2 mm layer)</p>
+        </li>
+        <li class="specs-item">
+          <p class="specs-list-title">WEIGHT &amp; MATERIAL</p>
+          <p class="specs-list-description">2.1 kg • 100% Bio-PLA+</p>
+        </li>
+      </ul>
+      <h3 class="specs-finishes-title">AVAILABLE FINISHES</h3>
+      <ul class="colors-list">
+        <li class="colors-item-first"></li>
+        <li class="colors-item-second"></li>
+        <li class="colors-item-third"></li>
+        <li class="colors-item-fourth"></li>
+      </ul>
+      <div class="border-bottom-section-specs">
+        <p class="bottom-section-text">
+          Includes 2.5 m braided floor cord &amp; weighted steel base
+        </p>
+        <p class="bottom-section-price">€260</p>
+      </div>
+    </div>
+    <div id="studio-process" class="modal-specs" popover>
+      <button
+        type="button"
+        class="svg-close"
+        popovertarget="studio-process"
+        popovertargetaction="hide"
+      >
+        <svg width="24" height="24">
+          <use href="./images/icons.svg#close"></use>
+        </svg>
+      </button>
+      <div class="justify-header-specs">
+        <p class="specs-articule">07 / STUDIO WORKFLOW</p>
+        <h3 class="specs-title">COPENHAGEN LAB</h3>
+      </div>
+      <img
+        class="specs-photo"
+        src="./images/lighter.jpg"
+        alt="COPENHAGEN LAB photo"
+      />
+      <ul class="specs-list">
+        <li class="specs-item">
+          <p class="specs-list-title">PRINT FARM</p>
+          <p class="specs-list-description">12 Custom Large-Format Units</p>
+        </li>
+        <li class="specs-item">
+          <p class="specs-list-title">NOZZLE SIZE</p>
+          <p class="specs-list-description">0.8 mm • Structural Spiral</p>
+        </li>
+        <li class="specs-item">
+          <p class="specs-list-title">QUALITY CHECK</p>
+          <p class="specs-list-description">Hand-Sanded &amp; Optical Test</p>
+        </li>
+        <li class="specs-item">
+          <p class="specs-list-title">PACKAGING</p>
+          <p class="specs-list-description">100% Plastic-Free Molded Pulp</p>
+        </li>
+      </ul>
+      <h3 class="specs-finishes-title">AVAILABLE FINISHES</h3>
+      <ul class="colors-list">
+        <li class="colors-item-first"></li>
+        <li class="colors-item-second"></li>
+        <li class="colors-item-third"></li>
+        <li class="colors-item-fourth"></li>
+      </ul>
+      <div class="border-bottom-section-specs">
+        <p class="bottom-section-text">
+          Printed locally on demand — zero warehouse overstock
+        </p>
+        <p class="bottom-section-price">LAB-04</p>
+      </div>
+    </div>
+    <div id="order-modal" class="modal-specs order-modal" popover>
+      <button
+        type="button"
+        class="svg-close"
+        popovertarget="order-modal"
+        popovertargetaction="hide"
+      >
+        <svg width="24" height="24">
+          <use href="./images/icons.svg#close"></use>
+        </svg>
+      </button>
+      <form>
+        <fieldset class="fieldset-mg">
+          <h3 class="custom-order-title">Custom order</h3>
+          <label for="name" class="label-text">Name</label>
+          <div class="svg-input-position">
+            <input
+              class="input-border"
+              type="text"
+              id="name"
+              placeholder="Jacobe Mercer"
+              required
+            /><svg class="svg-input" width="16" height="16">
+              <use href="./images/icons.svg#person"></use>
+            </svg>
+          </div>
+          <label for="phone" class="label-text">Phone</label>
+          <div class="svg-input-position">
+            <input
+              class="input-border"
+              type="tel"
+              id="phone"
+              placeholder="+1 (111) 11 11"
+              required
+            /><svg class="svg-input" width="16" height="16">
+              <use href="./images/icons.svg#phone"></use>
+            </svg>
+          </div>
+          <label for="email" class="label-text">Email</label>
+          <div class="svg-input-position">
+            <input
+              class="input-border"
+              type="email"
+              id="email"
+              placeholder="example@gmail.com"
+              required
+            /><svg class="svg-input" width="16" height="16">
+              <use href="./images/icons.svg#email"></use>
+            </svg>
+          </div>
+          <label for="model" class="label-text">Model</label>
+          <select id="model" class="input-border select-padds" required>
+            <option value="AURA 01">AURA 01 — Table Lamp (€140)</option>
+            <option value="SOLIS">SOLIS — Pendant Lamp (€180)</option>
+            <option value="ORBIT">ORBIT — Bedside Lamp (€110)</option>
+            <option value="LUMEN">LUMEN — Floor Lamp (€260)</option>
+          </select>
+          <p class="label-text">Color</p>
+          <div class="radio-display">
+            <label class="label-radio"
+              >Pure White<input
+                name="color"
+                class="input-radio input-radio-first"
+                type="radio"
+                value="white"
+                checked /></label
+            ><label class="label-radio"
+              >Warm Sand<input
+                name="color"
+                class="input-radio input-radio-second"
+                type="radio"
+                value="sand"
+            /></label>
+            <label class="label-radio"
+              >Stone Gray<input
+                name="color"
+                class="input-radio input-radio-third"
+                type="radio"
+                value="gray" /></label
+            ><label class="label-radio"
+              >Matte Graphite<input
+                name="color"
+                class="input-radio input-radio-fourth"
+                type="radio"
+                value="graphite"
+            /></label>
+          </div>
+        </fieldset>
+      </form>
+    </div>
+  </body>
+</html>
